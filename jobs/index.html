@@ -222,6 +222,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted-2)
   // Sample apply goes to the platform that has the nurse sign-up today; switch to
   // HOSTS.prod-based LOGIN once production has the New Nurse button.
   var SAMPLE_PLATFORM = "https://gc5a929f049c2d8-qk2qivi654mzfkaa.adb.us-chicago-1.oraclecloudapps.com/ords/r/wksp_unityvms/unity-vms/login20020";
+  var SAMPLE_SIGNUP = SAMPLE_PLATFORM.replace(/login20020$/, "nurse-sign-up");
   var SAMPLE_NOTE = "This is a sample listing that shows how jobs appear on UnityCoreOS. It is not a real open position.";
   var SAMPLES = [
     { token: "sample-icu", sample: true, title: "Travel Nurse - ICU (Adult) - Austin, TX", company: "Example Staffing Co.",
@@ -450,8 +451,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted-2)
       + "sign in if you already have a Unity account, or create a free nurse account in a couple of minutes.</p>"
       + '<div class="choice">'
       + '<a class="btn" href="' + esc(SAMPLE_PLATFORM) + '">I have a Unity account — Sign in</a>'
-      + '<a class="btn ghost" href="' + esc(SAMPLE_PLATFORM) + '">I\'m new to Unity — Create an account</a>'
-      + '<p class="hint" style="margin:0">On the Unity page, choose <b>Sign In</b> or <b>New Nurse</b>.</p>'
+      + '<a class="btn ghost" href="' + esc(SAMPLE_SIGNUP) + '">I\'m new to Unity — Create an account</a>'
       + "</div></aside></div>";
     $("back").addEventListener("click", showList);
   }
